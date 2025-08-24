@@ -28,7 +28,7 @@ const StyledButton = styled(Button)<{ $active?: boolean }>`
 const StyledHeader = styled(Header)`
   height: 60px;
   padding: 0 24px;
-  background: #b41b37;
+  background: #ED232A;
   display: flex;
   align-items: center;
   justify-content: space-between;
